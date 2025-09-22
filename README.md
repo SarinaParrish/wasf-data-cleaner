@@ -1,7 +1,7 @@
 # WASF Data Project
 
 This project demonstrates scraping, cleaning, and combining CSV data using Pandas.
-It started as a personal exploration (Weather And Something Fun), and I’ve used it here to practice data cleaning with Python.
+It started as a personal exploration to show recividism rates in my hometown, and I’ve used it here to practice data cleaning with Python.
 
 ## Features
 - Load multiple CSV files
